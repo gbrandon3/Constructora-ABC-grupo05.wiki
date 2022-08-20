@@ -3,10 +3,10 @@
 ## Procesar alarmas (2 secs)
 ## Disponibilidad general (99,99%)
 ## Acceso a la plataforma (99,95%)
-## Monitoreo ubicaciones (2 secs)
+## _Monitoreo ubicaciones (2 secs)_
 ## Perdida conexión (< 1 sec)
 ## Reporte auditoria (99,9%)
-## Analisis eventos (4 secs)
+## _Analisis eventos (4 secs)_
 
 # Plataforma clientes
 ## Alarmas de apertura de puertas y ventanas (2 secs)
@@ -14,5 +14,5 @@
 ## Alarmas de signos vitales de adultos mayores (2 secs)
 ## Administración de ubicaciones (5 secs)
 ## Acceso a la plataforma (3 secs)
-## Administración de reglas (5 secs)
+## _Administración de reglas (5 secs)_
 ## Botón de pánico (2 secs)
