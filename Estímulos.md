@@ -10,7 +10,7 @@
 
 # Plataforma clientes
 *  Alarmas de apertura de puertas y ventanas (2 secs)
-* Alarmas de sensores de ambiente (2 secs)
+* Alarmas de sensores de ambiente (2 secs)*
 * Alarmas de signos vitales de adultos mayores (2 secs)
 *  Administración de ubicaciones (5 secs)
 *  Acceso a la plataforma (3 secs)
