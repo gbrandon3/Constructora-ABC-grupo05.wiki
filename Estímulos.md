@@ -4,7 +4,7 @@
 * Disponibilidad general (99,99%)
 *  Acceso a la plataforma (99,95%)
 *  **_Monitoreo ubicaciones (2 secs)_***
-* Perdida conexión (< 1 sec)
+* **Perdida conexión (< 1 sec)***
 * Reporte auditoria (99,9%)
 *  **_Analisis eventos (4 secs)_***
 
