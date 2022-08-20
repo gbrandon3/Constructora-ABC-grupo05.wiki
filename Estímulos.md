@@ -13,6 +13,6 @@
 * Alarmas de sensores de ambiente (2 secs)*
 * Alarmas de signos vitales de adultos mayores (2 secs)
 *  Administración de ubicaciones (5 secs)
-*  Acceso a la plataforma (3 secs)
+*  **Acceso a la plataforma (3 secs)***
 *  **_Administración de reglas (5 secs)_***
 *  **_Botón de pánico (2 secs)_***
