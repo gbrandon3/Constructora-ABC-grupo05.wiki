@@ -15,4 +15,4 @@
 *  Administración de ubicaciones (5 secs)
 *  Acceso a la plataforma (3 secs)
 *  **_Administración de reglas (5 secs)_***
-*  Botón de pánico (2 secs)
+*  Botón de pánico (2 secs) *
