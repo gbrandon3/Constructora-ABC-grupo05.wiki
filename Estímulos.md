@@ -1,6 +1,6 @@
 # Plataforma operadores
 *  **Reporte de monitoreo, clientes (3 secs)***
-*  Procesar alarmas (2 secs)
+*  **Procesar alarmas (2 secs)***
 * Disponibilidad general (99,99%)
 *  Acceso a la plataforma (99,95%)
 *  **_Monitoreo ubicaciones (2 secs)_***
