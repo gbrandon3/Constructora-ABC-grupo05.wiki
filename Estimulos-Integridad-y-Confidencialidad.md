@@ -5,7 +5,7 @@
 * Creación nueva ubicación
 * Editar ubicación
 * Borrar ubicación
-* Monitoreo de sensores
+* Monitoreo de sensores de ambiente
 # Operador
 * Generación de reportes de monitoreo
 * Monitoreo de ubicación
