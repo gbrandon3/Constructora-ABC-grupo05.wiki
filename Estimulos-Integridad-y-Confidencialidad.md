@@ -1,6 +1,6 @@
 # Cliente
-* Creación nueva regla
-* Editar regla
+* Creación nueva regla -solo cliente puede hacerlo(Integridad), Solo yo como cliente puedo acceder a ella(Confidencialidad)
+* Editar regla - Solo el cliente puede hacerlo(Integridad), Solo yo como cliente puedo acceder a ella(Confidencialidad)
 * Borrar regla
 * Creación nueva ubicación
 * Editar ubicación
