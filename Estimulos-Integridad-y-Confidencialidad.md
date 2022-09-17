@@ -8,4 +8,4 @@
 
 # Operador
 * Generación de reportes de monitoreo
-*
+* Monitoreo de ubicación
